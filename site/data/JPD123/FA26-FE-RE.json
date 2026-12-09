@@ -1,0 +1,640 @@
+{
+  "id": "FA26-FE-RE",
+  "subject": "JPD123",
+  "term": "FA26",
+  "code": "FE-RE",
+  "title": "JPD123 · FA26 · FE-RE",
+  "source": "https://fuexam.me/threads/jpd123-fa26-fe-re.1704/",
+  "questions": [
+    {
+      "n": 1,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nハノイ＿＿＿＿大きい　きょうかい＿＿＿＿あります。",
+      "options": {
+        "A": "の／に",
+        "B": "で／が",
+        "C": "に／が",
+        "D": "は／と"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 2,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống:\nりょうり（＿＿＿＿）何が　いちばん　すきですか。",
+      "options": {
+        "A": "は",
+        "B": "で",
+        "C": "が",
+        "D": "に"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 3,
+      "text": "Các từ trong ngoặc [   ] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\n毎日　日本語の　CDを【ききます】。",
+      "options": {
+        "A": "問きます",
+        "B": "聞きます",
+        "C": "間きます",
+        "D": "開きます"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 4,
+      "text": "Các từ trong ngoặc [   ] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\n【らいげつ】とうきょうで　おはなびが　あります。",
+      "options": {
+        "A": "今月",
+        "B": "先月",
+        "C": "来月",
+        "D": "令月"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 5,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nきのう、風邪(かぜ)でしたから、＿＿＿＿＿＿＿＿。",
+      "options": {
+        "A": "コンサートへ　行きます",
+        "B": "どこへも　行きませんでした",
+        "C": "国(くに)へ　かえりません",
+        "D": "こんばん、うちで　べんきょうします"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 6,
+      "text": "Các từ trong ngoặc [   ] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\nまいにち、本を【よみます】。",
+      "options": {
+        "A": "読みます",
+        "B": "休みます",
+        "C": "飲みます",
+        "D": "見みます"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 7,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n日本の　食べ物で　すしが　（＿＿＿＿）すきです。",
+      "options": {
+        "A": "とても",
+        "B": "たいへん",
+        "C": "ぜんぜん",
+        "D": "いちばん"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 8,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nまいばん、おさらを　（＿＿＿＿）。",
+      "options": {
+        "A": "あらいます",
+        "B": "ひきます",
+        "C": "すいます",
+        "D": "かけます"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 9,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống:\nえきまで　ともだち（＿＿＿＿）むかえに　行きます。",
+      "options": {
+        "A": "の",
+        "B": "と",
+        "C": "を",
+        "D": "に"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 10,
+      "text": "Các chữ Hán trong ngoặc [   ] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\nきのう【来日】しました。",
+      "options": {
+        "A": "らいにち",
+        "B": "らいじつ",
+        "C": "あした",
+        "D": "らいひ"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 11,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n今　ギターを（＿＿＿＿）います。",
+      "options": {
+        "A": "ひいて",
+        "B": "ひって",
+        "C": "ひいで",
+        "D": "ひきて"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 12,
+      "text": "Các chữ Hán trong ngoặc [   ] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\nモスクワは　ロシアの【東】です。",
+      "options": {
+        "A": "にし",
+        "B": "ひがし",
+        "C": "みなみ",
+        "D": "きた"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 13,
+      "text": "Các từ trong ngoặc [   ] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\nどんな【りょうり】が　すきですか",
+      "options": {
+        "A": "料野",
+        "B": "料理",
+        "C": "科理",
+        "D": "科野"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "review: Câu 13: C 科理 (và A/D 野) là chữ sai; đáp án 料理 là B"
+    },
+    {
+      "n": 14,
+      "text": "Các chữ Hán trong ngoặc [   ] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\nこの　かばんは【大きい】ですね。",
+      "options": {
+        "A": "ああきい",
+        "B": "おきい",
+        "C": "あきい",
+        "D": "おおきい"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 15,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n私の　まちは　とても＿＿＿＿＿＿＿＿です。",
+      "options": {
+        "A": "あまい",
+        "B": "にぎやか",
+        "C": "つめたい",
+        "D": "おいしい"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 16,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nわたしの　大学(だいがく)は　あまり　おおきくないです（＿＿＿＿）、いい大学です。",
+      "options": {
+        "A": "が",
+        "B": "ね",
+        "C": "と",
+        "D": "そして"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 17,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA：ハノイから　日本まで（＿＿＿＿＿＿＿＿）ですか。\nB：五時間くらいです。",
+      "options": {
+        "A": "どんなくらい",
+        "B": "どうくらい",
+        "C": "どれくらい",
+        "D": "どのくらい"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "review: Câu 17: C どれくらい cũng có thể chấp nhận, mơ hồ"
+    },
+    {
+      "n": 18,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nスープに（＿＿＿＿）をいれます。",
+      "options": {
+        "A": "れいぞうこ",
+        "B": "いす",
+        "C": "だいどころ",
+        "D": "しお"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 19,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nこんばん（＿＿＿＿＿＿）があります。",
+      "options": {
+        "A": "ざんねん",
+        "B": "やくそく",
+        "C": "きせつ",
+        "D": "おとどい"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "review: Câu 19: D おとどい có thể là おととい; không ảnh hưởng đáp án"
+    },
+    {
+      "n": 20,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n名前を（＿＿＿＿）ください。",
+      "options": {
+        "A": "かいて",
+        "B": "かいたい",
+        "C": "かって",
+        "D": "かい"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 21,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA：（＿＿＿＿＿＿）パーティーに　行きませんか。\nB：いそがしいですから。",
+      "options": {
+        "A": "どうして",
+        "B": "どのくらい",
+        "C": "X",
+        "D": "どれくらい"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "Phương án C trong ảnh chỉ ghi 'X' (lỗi có sẵn trong ảnh, giữ nguyên văn).; review: Câu 21: C chỉ là X (lỗi ảnh); không ảnh hưởng"
+    },
+    {
+      "n": 22,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA：いっしょに　バーベキューを　しませんか。\nB：ええ、いいですね。（＿＿＿＿＿＿）。",
+      "options": {
+        "A": "しましょうか",
+        "B": "しました",
+        "C": "しましょう",
+        "D": "しません"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 23,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nほうりゅうじは　＿＿＿＿＿＿＿＿おてらです。",
+      "options": {
+        "A": "からい",
+        "B": "さむい",
+        "C": "つめたい",
+        "D": "ふるい"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 24,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n田中　「明日(あした)、いっしょに　えいがを　見に　行きませんか。」\nミラー「（＿＿＿＿＿＿＿＿）。」",
+      "options": {
+        "A": "すみません、行きます",
+        "B": "はい、行きません",
+        "C": "いいえ、行きます",
+        "D": "すみません、ちょっと…"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 25,
+      "text": "Các chữ Hán trong ngoặc [   ] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\nアニメの　【人物】が　すきです。",
+      "options": {
+        "A": "じんぶつ",
+        "B": "じんもの",
+        "C": "ひともの",
+        "D": "にんぶつ"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 26,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nもう、くすりを（＿＿＿＿＿＿＿＿）か。",
+      "options": {
+        "A": "のみませんでした",
+        "B": "のみます",
+        "C": "のみません",
+        "D": "のみました"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 27,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA：いっしょに　おまつりに　いきませんか。\nB：ぜひ＿＿＿＿＿＿＿＿",
+      "options": {
+        "A": "いきました。",
+        "B": "あついです。",
+        "C": "かいます。",
+        "D": "いきたいです。"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 28,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA：きのうの　パーティーは　たのしかったですか。\nB：いいえ、＿＿＿＿＿＿＿＿です。",
+      "options": {
+        "A": "たのしい",
+        "B": "たのしくない",
+        "C": "たのしくなかった",
+        "D": "たのしかった"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 29,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nおかねが　ありませんから、ともだちに　おかねを（＿＿＿＿＿＿）。",
+      "options": {
+        "A": "のみました",
+        "B": "かしました",
+        "C": "あそびました",
+        "D": "かりました"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 30,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nやきゅうを＿＿＿＿＿＿＿＿。",
+      "options": {
+        "A": "いきます",
+        "B": "かえります",
+        "C": "あそびます",
+        "D": "します"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    }
+  ]
+}

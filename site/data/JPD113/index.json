@@ -1,0 +1,112 @@
+{
+  "exams": [
+    {
+      "id": "FA26-FE",
+      "title": "JPD113 · FA26 · FE",
+      "term": "FA26",
+      "code": "FE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "FA26-FE-RE",
+      "title": "JPD113 · FA26 · FE-RE",
+      "term": "FA26",
+      "code": "FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SU26-B5-FE",
+      "title": "JPD113 · SU26 · B5-FE",
+      "term": "SU26",
+      "code": "B5-FE",
+      "count": 30,
+      "stats": {
+        "verified": 29,
+        "disputed": 0,
+        "aiOnly": 1
+      }
+    },
+    {
+      "id": "SU26-B5-FE-RE",
+      "title": "JPD113 · SU26 · B5-FE-RE",
+      "term": "SU26",
+      "code": "B5-FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SU26-FE",
+      "title": "JPD113 · SU26 · FE",
+      "term": "SU26",
+      "code": "FE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SU26-FE-RE",
+      "title": "JPD113 · SU26 · FE-RE",
+      "term": "SU26",
+      "code": "FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SP26-B5-FE-RE",
+      "title": "JPD113 · SP26 · B5-FE-RE",
+      "term": "SP26",
+      "code": "B5-FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 1,
+        "disputed": 0,
+        "aiOnly": 29
+      }
+    },
+    {
+      "id": "SP26-FE",
+      "title": "JPD113 · SP26 · FE",
+      "term": "SP26",
+      "code": "FE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SP26-FE-RE",
+      "title": "JPD113 · SP26 · FE-RE",
+      "term": "SP26",
+      "code": "FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 25,
+        "disputed": 0,
+        "aiOnly": 5
+      }
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 {
   "subjects": [
+    { "code": "JPD113", "name": "Tiếng Nhật sơ cấp 1-A1.1", "semester": 3 },
+    { "code": "JPD123", "name": "Tiếng Nhật sơ cấp 1-A1.2", "semester": 4 },
     { "code": "MLN131", "name": "Chủ nghĩa xã hội khoa học", "semester": 9 },
     { "code": "VNR202", "name": "Lịch sử Đảng Cộng sản Việt Nam", "semester": 9 }
   ]
