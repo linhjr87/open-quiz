@@ -1,0 +1,100 @@
+{
+  "exams": [
+    {
+      "id": "FA26-FE",
+      "title": "JPD123 · FA26 · FE",
+      "term": "FA26",
+      "code": "FE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "FA26-FE-RE",
+      "title": "JPD123 · FA26 · FE-RE",
+      "term": "FA26",
+      "code": "FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SU26-B5-FE",
+      "title": "JPD123 · SU26 · B5-FE",
+      "term": "SU26",
+      "code": "B5-FE",
+      "count": 31,
+      "stats": {
+        "verified": 30,
+        "disputed": 1,
+        "aiOnly": 0
+      }
+    },
+    {
+      "id": "SU26-B5-FE-RE",
+      "title": "JPD123 · SU26 · B5-FE-RE",
+      "term": "SU26",
+      "code": "B5-FE-RE",
+      "count": 31,
+      "stats": {
+        "verified": 8,
+        "disputed": 0,
+        "aiOnly": 23
+      }
+    },
+    {
+      "id": "SU26-FE",
+      "title": "JPD123 · SU26 · FE",
+      "term": "SU26",
+      "code": "FE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SU26-FE-RE",
+      "title": "JPD123 · SU26 · FE-RE",
+      "term": "SU26",
+      "code": "FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SP26-B5-FE-RE",
+      "title": "JPD123 · SP26 · B5-FE-RE",
+      "term": "SP26",
+      "code": "B5-FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    },
+    {
+      "id": "SP26-FE-RE",
+      "title": "JPD123 · SP26 · FE-RE",
+      "term": "SP26",
+      "code": "FE-RE",
+      "count": 30,
+      "stats": {
+        "verified": 0,
+        "disputed": 0,
+        "aiOnly": 30
+      }
+    }
+  ]
+}
