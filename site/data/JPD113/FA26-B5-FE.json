@@ -1,0 +1,619 @@
+{
+  "id": "FA26-B5-FE",
+  "subject": "JPD113",
+  "term": "FA26",
+  "code": "B5-FE",
+  "title": "JPD113 · FA26 · B5-FE",
+  "source": "https://fuexam.me/threads/jpd113-fa26-b5-fe.1894/",
+  "questions": [
+    {
+      "n": 1,
+      "text": "グプタさんの　おくには　どちらですか。\n\nĐọc đoạn văn sau rồi trả lời các câu hỏi dưới đây:\n私は　グプタです。アメリカ人です。私は　日本の大学で　おんがくをべんきょうします。月曜日から　木曜日まで、大学で　べんきょうします。金曜日と土曜日に　(*)カラオケの店で　アルバイトをします。日曜日、こうえんで　サッカーをします。\n(*)カラオケの店で: ở quán karaoke",
+      "options": {
+        "A": "日本",
+        "B": "アメリカ",
+        "C": "フランス",
+        "D": "中国(ちゅうごく)"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 2,
+      "text": "グプタさんは　いつ　カラオケの店(みせ)で　アルバイトをしますか。\n\nĐọc đoạn văn sau rồi trả lời các câu hỏi dưới đây:\n私は　グプタです。アメリカ人です。私は　日本の大学で　おんがくをべんきょうします。月曜日から　木曜日まで、大学で　べんきょうします。金曜日と土曜日に　(*)カラオケの店で　アルバイトをします。日曜日、こうえんで　サッカーをします。\n(*)カラオケの店で: ở quán karaoke",
+      "options": {
+        "A": "土曜日と　日曜日",
+        "B": "金曜日と　土曜日",
+        "C": "月曜日から　木曜日まで",
+        "D": "金曜日から　日曜日まで"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 3,
+      "text": "Các từ trong ngoặc [　] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\nたまごは　【はっぴゃくえん】です。",
+      "options": {
+        "A": "八百円",
+        "B": "九百円",
+        "C": "九万円",
+        "D": "八万円"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 4,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống:\nA:　これは（　　　）のスープですか。\nB:　さかなとやさいのスープです。",
+      "options": {
+        "A": "なん",
+        "B": "いつ",
+        "C": "どこ",
+        "D": "だれ"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 5,
+      "text": "Các chữ Hán trong ngoặc [　] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\n\nこれは【一万】円です。",
+      "options": {
+        "A": "いちせん",
+        "B": "まん",
+        "C": "いちひゃく",
+        "D": "いちまん"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 6,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống:\nA:　やすみは（　　　）ですか。\nB:　日曜日です。",
+      "options": {
+        "A": "なんじ",
+        "B": "なん",
+        "C": "いくら",
+        "D": "いつ"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 7,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA:　これは　いくらですか。\nB:　（　　　）は　千円です。",
+      "options": {
+        "A": "それ",
+        "B": "あそこ",
+        "C": "あれ",
+        "D": "そこ"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 8,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA「（　　　）いま　何時ですか。」\nB「10時です」",
+      "options": {
+        "A": "すみません",
+        "B": "はじめまして",
+        "C": "おねがいします",
+        "D": "どうも"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 9,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\nA:　Bさんの　しゅみは　なんですか。\nB:　サッカーです。\nA:　（　　　　　　）。",
+      "options": {
+        "A": "私の　しゅみは　サッカーですか。",
+        "B": "私の　しゅみは　サッカーです。",
+        "C": "私の　しゅみも　サッカーですか。",
+        "D": "私の　しゅみも　サッカーです。"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 10,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống:\nとしょかんは（　　　）から（　　　）までですか。",
+      "options": {
+        "A": "なん/なん",
+        "B": "なん曜日/なん曜日",
+        "C": "日/日",
+        "D": "なん曜/なん曜"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 11,
+      "text": "Chọn đáp án thích hợp trong A, B, C, D để điền vào ngoặc cho câu sau:\nA「おしごとは？」\nB「（　　　）です。」",
+      "options": {
+        "A": "なまえ",
+        "B": "おくに",
+        "C": "しゃいん",
+        "D": "きょうし"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 12,
+      "text": "Các chữ Hán trong ngoặc [　] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\n\nやまださんは　【日本人】です。",
+      "options": {
+        "A": "にほんにん",
+        "B": "にほんじん",
+        "C": "にほんひと",
+        "D": "にっぽんにん"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 13,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống:\nA:　Tシャツは　（　　　）ですか。\nB:　700円です。",
+      "options": {
+        "A": "どこ",
+        "B": "いくら",
+        "C": "だれ",
+        "D": "なん"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 14,
+      "text": "Các từ trong ngoặc [　] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\nA: おしごとは？\nB:　私は　【フランスご】の　きょうしです。",
+      "options": {
+        "A": "フランス言",
+        "B": "フランス観",
+        "C": "フランス語",
+        "D": "フランス認"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 15,
+      "text": "Các chữ Hán trong ngoặc [　] có cách đọc tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D\n\nきょうは　【何日】ですか。",
+      "options": {
+        "A": "なんひ",
+        "B": "なにひ",
+        "C": "なんにち",
+        "D": "なににち"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 16,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nミラーさんは　学生です。やまださん（　　　）学生です。",
+      "options": {
+        "A": "も",
+        "B": "と",
+        "C": "で",
+        "D": "や"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 17,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nA: 毎日(まいにち)、あさごはんを　食（た）べますか。\nB: いいえ、私は　あさ、なに（　　　）食（た）べません。",
+      "options": {
+        "A": "へ",
+        "B": "も",
+        "C": "で",
+        "D": "を"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 18,
+      "text": "Chọn đáp án thích hợp trong A, B, C, D để điền vào ngoặc cho câu sau:\n\nごぜん（　　　）をたべます。",
+      "options": {
+        "A": "ひるごはん",
+        "B": "ひるライス",
+        "C": "あさライス",
+        "D": "あさごはん"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 19,
+      "text": "Các từ trong ngoặc [　] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\n\nA: リンさんは　おいくつですか。\nB: 【ろくじゅうはっさい】です。",
+      "options": {
+        "A": "六十八才",
+        "B": "六十九才",
+        "C": "七十九才",
+        "D": "四十八才"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 20,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nA「にほんへ　いきます。」\nB「へえ。（　　　　　）。」",
+      "options": {
+        "A": "そうです",
+        "B": "いいです",
+        "C": "そうですか",
+        "D": "えっ"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 21,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nなつやすみ、くにへ　（　　　　）か。",
+      "options": {
+        "A": "べんきょうします",
+        "B": "します",
+        "C": "かえります",
+        "D": "いきます"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "pass2: text 'くにへ（' -> 'くにへ　（'"
+    },
+    {
+      "n": 22,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nやまださんは（　　　）で　とけいを　かいます。",
+      "options": {
+        "A": "びょういん",
+        "B": "スーパー",
+        "C": "ゆうびんきょく",
+        "D": "たいいくかん"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 23,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\n私は　土曜日、どこも（　　　　　）。",
+      "options": {
+        "A": "します",
+        "B": "いきます",
+        "C": "しません",
+        "D": "いきません"
+      },
+      "pick": 1,
+      "answer": [
+        "D"
+      ],
+      "aiAnswer": [
+        "D"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 24,
+      "text": "Chọn đáp án thích hợp trong A, B, C, D để điền vào ngoặc cho câu sau:\n\nそれは　とりにくの（　　　）です。",
+      "options": {
+        "A": "イチゴ",
+        "B": "カレー",
+        "C": "ケーキ",
+        "D": "ジュース"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 25,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nA「（　　　）。おなまえは？」\nB「　あ、サントスです。」",
+      "options": {
+        "A": "おねがいします",
+        "B": "あのう、すみません",
+        "C": "こちらこそ",
+        "D": "そうですか"
+      },
+      "pick": 1,
+      "answer": [
+        "B"
+      ],
+      "aiAnswer": [
+        "B"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "pass2: options.B 'あの、すみません' -> 'あのう、すみません'"
+    },
+    {
+      "n": 26,
+      "text": "Dựa vào các từ gợi ý cho sẵn hãy chọn câu có ý nghĩa hoàn chỉnh trong các phương án A,B,C,D dưới đây:\n\nカルロスさん／ですか／たんじょうび／いつ",
+      "options": {
+        "A": "たんじょうび　の　カルロスさんは　いつ　ですか。",
+        "B": "いつは　たんじょうびの　カルロスさん　ですか。",
+        "C": "カルロスさんの　たんじょうびは　いつ　ですか。",
+        "D": "カルロスさんも　たんじょうびは　いつ　ですか。"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 27,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nふゆやすみ、アリさんの　くにへ　（　　　）。",
+      "options": {
+        "A": "いきます",
+        "B": "かえります",
+        "C": "します",
+        "D": "べんきょうします"
+      },
+      "pick": 1,
+      "answer": [
+        "A"
+      ],
+      "aiAnswer": [
+        "A"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": "pass2: text 'くにへ（' -> 'くにへ　（'"
+    },
+    {
+      "n": 28,
+      "text": "Các từ trong ngoặc [　] dưới đây có chữ Hán tương ứng như thế nào? Hãy chọn đáp án đúng trong A, B, C, D:\n\n私は　【かようび】から　きんようびまで　べんきょうします。",
+      "options": {
+        "A": "金曜日",
+        "B": "月曜日",
+        "C": "火曜日",
+        "D": "木曜日"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    },
+    {
+      "n": 29,
+      "text": "Chọn trong A, B, C, D đáp án thích hợp để điền vào chỗ trống\n\nA: あさ　なにを　たべますか。\nB: （　　　）たべません。",
+      "options": {
+        "A": "なにを",
+        "B": "なに",
+        "C": "なにも",
+        "D": "なんも"
+      },
+      "pick": 1,
+      "answer": [
+        "C"
+      ],
+      "aiAnswer": [
+        "C"
+      ],
+      "commentAnswer": null,
+      "commentVotes": null,
+      "status": "ai-only",
+      "ocrNote": null
+    }
+  ]
+}
